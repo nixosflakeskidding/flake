@@ -126,7 +126,7 @@ boot.extraModprobeConfig = ''
 '';
 programs.bash.shellAliases = {
   sober = "flatpak run org.vinegarhq.Sober";
-  rebuild = "nixos-rebuild switch --impure --flake /home/joe/nixos#nixos";
+  rebuild = "doas nixos-rebuild switch --impure --flake /home/joe/nixos#nixos";
 };
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
