@@ -98,6 +98,7 @@ nix.settings.experimental-features = [ "nix-command" "flakes" ];
     xclip
     bat
     ghostty
+    unzip
   ];
 services.xserver.windowManager.oxwm.enable = true;
 powerManagement.cpuFreqGovernor = "performance";
@@ -125,7 +126,7 @@ boot.extraModprobeConfig = ''
 '';
 programs.bash.shellAliases = {
   sober = "flatpak run org.vinegarhq.Sober";
-  rebuild = "nixos-rebuild switch --flake /home/joe/nixos#nixos";
+  rebuild = "nixos-rebuild switch --impure --flake /home/joe/nixos#nixos";
 };
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
