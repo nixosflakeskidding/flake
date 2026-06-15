@@ -99,6 +99,7 @@ nix.settings.experimental-features = [ "nix-command" "flakes" ];
     bat
     ghostty
     unzip
+    picom
   ];
 services.xserver.windowManager.oxwm.enable = true;
 powerManagement.cpuFreqGovernor = "performance";
